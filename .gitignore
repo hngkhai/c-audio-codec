@@ -1,0 +1,13 @@
+# Ignore compiled executables
+*.exe
+*.o
+
+# Ignore generated audio and delta files
+output/
+logs/
+
+# Optional: Ignore the input test file if it's huge, 
+# but you can leave this out if you want to share the test file.
+input/*.wav
+
+old_scripts/
